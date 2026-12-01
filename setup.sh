@@ -49,7 +49,7 @@ echo "Service 2 URL: $SERVICE2_URL"
 
 gcloud compute instances create hw9-client \
   --zone="$ZONE" --machine-type=e2-micro \
-  --image-family=debian-12 --image-project=debian-cloud
+  --image-family=ubuntu-2404-lts-amd64 --image-project=ubuntu-os-cloud
 
 gcloud container clusters create-auto "$CLUSTER" --region="$REGION"
 gcloud container clusters get-credentials "$CLUSTER" --region="$REGION"
